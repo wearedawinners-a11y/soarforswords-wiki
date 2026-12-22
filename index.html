@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soar for Swords wiki</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23100b2a'/%3E%3Cpolygon points='32,6 38,40 26,40' fill='%23e9f4ff'/%3E%3Crect x='18' y='40' width='28' height='6' rx='3' fill='%23ffd23f'/%3E%3Crect x='29' y='46' width='6' height='12' rx='2' fill='%2370e9ff'/%3E%3C/svg%3E">
+<meta name="description" content="A wiki for the Roblox game Soar for Swords: every sword with its rarity, odds, income and how to get it, plus traits, areas, training, plots, armor, The Beyond, ascension and the Star Tree, boosts, shop, events, quests and the Christmas pass. Includes a luck calculator and a drag-and-drop tier list maker. Dark game-style pages with a sky-to-space map of the areas.">
+<meta property="og:title" content="Soar for Swords wiki">
+<meta property="og:description" content="A wiki for the Roblox game Soar for Swords: every sword with its rarity, odds, income and how to get it, plus traits, areas, training, plots, armor, The Beyond, ascension and the Star Tree, boosts, shop, events, quests and the Christmas pass. Includes a luck calculator and a drag-and-drop tier list maker. Dark game-style pages with a sky-to-space map of the areas.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#100b2a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="luck/calc_ui.css">
+<link rel="stylesheet" href="tierlist/tierlist.css">
+<style>
+:root{color-scheme:dark;--bg:#100b2a;--panel:#1a1446;--panel2:#231c5a;--line:#362e78;--ink:#f3f1ff;--mute:#b4aee0;--ice:#70e9ff;--gold:#ffd23f;--hot:#ff5c8a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hdr,56px) + 8px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;line-height:1.05;margin:0 0 .45em;font-weight:700}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:21px;margin-top:1.4em}
+p{margin:.3em 0 .9em;max-width:70ch}
+a{color:var(--ice)}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.alt{background:#140e36}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+.muted{color:var(--mute)}.small{font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Fredoka,system-ui,sans-serif;font-weight:600;color:var(--mute);background:var(--panel)}
+.tbl{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);margin:12px 0 20px}
+button,select,input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 12px}
+button{cursor:pointer;font-family:Fredoka,system-ui,sans-serif;font-weight:600}
+:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
+.chip{display:inline-block;padding:2px 9px;border-radius:999px;font:600 13px/1.6 Fredoka,system-ui,sans-serif;color:#100b2a;white-space:nowrap}
+details summary{padding-block:11px;min-height:44px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:calc(8em + 10px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+#top{position:sticky;top:0;z-index:20;background:#100b2a;border-bottom:1px solid var(--line);padding:8px max(5vw,16px)}
+#top .wrap{display:flex;gap:14px;align-items:center}
+#top b{font:700 20px Fredoka,system-ui,sans-serif;color:var(--ice);flex:none}
+#nav{position:relative;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-block:2px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);padding-right:40px}
+#nav::-webkit-scrollbar{display:none}
+#nav a{flex:none;color:var(--ink);text-decoration:none;font:600 15px Fredoka,system-ui,sans-serif;padding:8px 12px;border-radius:999px;background:var(--panel);display:flex;align-items:center}
+@media(pointer:coarse){#nav a{min-height:44px;padding-inline:14px}}
+#nav a:hover{background:var(--panel2)}
+#nav a[aria-current]{background:var(--ice);color:#100b2a}
+@media(max-width:600px){#top b{display:none}}
+</style>
+<header id="top"><div class="wrap"><b>Soar for Swords</b><nav id="nav" aria-label="Sections">
+<a href="#swords">Swords</a><a href="#traits">Traits</a><a href="#luck">Luck calculator</a><a href="#tierlist">Tier list maker</a><a href="#mastery">Mastery</a><a href="#areas">Areas</a><a href="#training">Training</a><a href="#plots">Plots</a><a href="#armor">Armor</a><a href="#beyond">The Beyond</a><a href="#ascension">Ascension</a><a href="#boosts">Boosts</a><a href="#shop">Shop</a><a href="#events">Events</a><a href="#quests">Quests &amp; pass</a><a href="#index">Index</a><a href="#currencies">Currencies</a><a href="#other">More</a>
+</nav></div></header>
+
+<style>
+#hero{background:linear-gradient(180deg,#100b2a,#16104a);padding-top:clamp(20px,3vw,40px)}
+#hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(16px,3vw,40px);align-items:center}
+#hero h1{font-size:clamp(38px,6vw,64px);color:#fff}
+#hero p{font-size:17px;color:var(--mute)}
+#figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+#figs div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px}
+#figs b{display:block;font:700 clamp(26px,3.4vw,38px)/1 Fredoka,system-ui,sans-serif;color:var(--gold)}
+#figs span{font-size:14px;color:var(--mute)}
+#ladder{width:100%;height:clamp(420px,62vh,600px);display:block;border-radius:20px}
+@media(max-width:860px){#hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="hero" class="band"><div class="wrap">
+<div>
+<h1>Soar for Swords wiki</h1>
+<p>Launch from the cannon, fly up through nine areas into The Beyond and roll for swords on the way. Every number here is read straight from the game's files, so odds, income and costs match what you'll get in game.</p>
+<div id="figs"></div>
+<p class="small muted" id="stamp"></p>
+</div>
+<svg id="ladder" role="img" aria-label="Map of the areas from the Beginner Zone up to The Beyond, with the strength needed to reach each"></svg>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.filters input{flex:1 1 220px}
+.filters select{flex:1 1 160px}
+#swordTbl th[data-k]{padding:0}
+.thb{all:unset;box-sizing:border-box;display:block;width:100%;padding:9px 10px;cursor:pointer;font:inherit;color:inherit;min-height:44px}
+.thb:focus-visible{outline:3px solid var(--ice);outline-offset:-3px}
+.thb::after{content:" ↕";opacity:.45}
+[aria-sort=ascending] .thb::after{content:" ↑";opacity:1;color:var(--ice)}
+[aria-sort=descending] .thb::after{content:" ↓";opacity:1;color:var(--ice)}
+[aria-sort=ascending] .thb,[aria-sort=descending] .thb{color:var(--ink)}
+.howM{display:none}
+.howM>summary{font-weight:700}
+#swordTbl tr.none td{color:var(--mute);padding:18px 12px}
+@media(min-width:601px) and (max-width:900px){#swordTbl thead{display:none}#swordTbl tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-block:10px;border-bottom:1px solid var(--line)}#swordTbl td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:calc(6em + 10px)}#swordTbl td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--mute)}#swordTbl td[data-l=""]{grid-column:1/-1;padding-inline-start:10px}#swordTbl td[data-l=""]::before{display:none}#swordTbl tr.none td{grid-column:1/-1;padding-inline-start:12px}}
+@media(max-width:600px){.howD{display:none}.howM{display:block}.stack tr.none td,.stack td[data-l=""]{padding-inline-start:10px}.stack td[data-l=""]::before{display:none}}
+.sname{font-weight:800}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;vertical-align:baseline}
+details summary{cursor:pointer;color:var(--ice);font-size:14px}
+td details p{font-size:14px;color:var(--mute);margin:.3em 0}
+#rarityBar{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+</style>
+<section id="swords" class="band"><div class="wrap">
+<h2>Swords</h2>
+<p>Every sword you can get, from the guaranteed Common Sword to the six Beyond swords. Odds are the "1 in N" the game shows before any luck. Use the Sort menu to change the order.</p>
+<div id="rarityBar" aria-label="Rarities from lowest to highest"></div>
+<div class="filters">
+<input id="sq" type="search" placeholder="Search swords" aria-label="Search swords">
+<select id="sr" aria-label="Rarity"></select>
+<select id="sc" aria-label="Category"></select>
+<select id="sa" aria-label="Where"></select>
+<select id="ssort" aria-label="Sort by"></select>
+</div>
+<p class="small muted" id="scount"></p>
+<div class="tbl"><table id="swordTbl" class="stack"><thead><tr><th data-k="name" aria-sort="none"><button type="button" class="thb">Sword</button></th><th data-k="rarityOrder" aria-sort="none"><button type="button" class="thb">Rarity</button></th><th data-k="where" aria-sort="none"><button type="button" class="thb">Where</button></th><th data-k="odds" aria-sort="none"><button type="button" class="thb">Odds</button></th><th data-k="income" aria-sort="none"><button type="button" class="thb">Income</button></th><th>How to get</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
+.tcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.tcard h4{font:700 19px Fredoka,system-ui,sans-serif;margin:0 0 4px}
+.tcard .odds{font:700 24px Fredoka,system-ui,sans-serif;color:var(--gold)}
+.tcard p{font-size:14px;margin:.4em 0}
+</style>
+<section id="traits" class="band alt"><div class="wrap">
+<h2>Traits: qualities, mutations, times and sizes</h2>
+<p id="traitIntro">A sword can roll extra traits on the launch that gives it. Each one multiplies its income. The odds below are the base odds; what makes each one likelier is written on its card.</p>
+<div id="traitBody"></div>
+</div></section>
+
+<section id="luck" class="band"><div class="wrap">
+<h2>Luck calculator</h2>
+<p>Pick where you launch and the boosts you have, and see the odds for every sword there, plus about how many launches each one takes.</p>
+<div id="luckMount" style="--sfs-luck-top:var(--hdr,56px)"></div>
+</div></section>
+
+<section id="tierlist" class="band alt"><div class="wrap">
+<h2>Tier list maker</h2>
+<p>Drag swords into tiers (or tap a sword, then tap a tier), then copy it for Discord or save it as a picture.</p>
+<div id="tierMount"></div>
+</div></section>
+
+<style>
+.sys h3{color:var(--ice)}
+.tblT{font:700 17px/1.2 Fredoka,system-ui,sans-serif;color:var(--ink);margin:20px 0 -4px}
+.kv{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:4px 16px;margin:8px 0 16px}
+.kv dt{color:var(--mute);font-weight:600}.kv dd{margin:0}
+@media(max-width:600px){.kv{grid-template-columns:minmax(0,1fr)}.kv dd{margin-bottom:8px}}
+.src{font-size:13px;color:var(--mute);margin-top:18px}
+.lead{font-size:17px;color:var(--mute)}
+.sfigs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin:14px 0 8px}
+.sfigs div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.sfigs b{display:block;font:700 clamp(22px,3vw,32px)/1.05 Fredoka,system-ui,sans-serif;color:var(--gold)}
+.sfigs span{font-size:14px;color:var(--mute)}
+.callout{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:12px 0;font-weight:600}
+.pts{padding-left:1.2em;max-width:75ch}.pts li{margin:.25em 0}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;counter-reset:s}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;counter-increment:s}
+.steps b{display:block;font-family:Fredoka,system-ui,sans-serif;color:var(--ice)}.steps b::before{content:counter(s) ". "}
+.steps span{font-size:15px}
+.barsT{font-weight:800;margin-top:16px}
+.bars{display:grid;gap:6px;margin:6px 0 16px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) minmax(0,7em);gap:10px;align-items:center;font-size:15px}
+.bt{background:var(--panel);border-radius:999px;height:14px;overflow:hidden}.bt i{display:block;height:100%;background:var(--ice);border-radius:999px}
+.bv{font-weight:800;text-align:right}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) minmax(0,6em)}.bt{grid-column:1/-1;order:3}}
+details.more{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:12px 0}
+details.more summary{font-weight:700}
+</style>
+<div id="systems"></div>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+</style>
+<footer class="band"><div class="wrap">
+<p>Made from Soar for Swords' own game files. If something in game doesn't match, the game wins: tell a staff member in the Discord.</p>
+</div></footer>
+
+<script src="data1.js"></script>
+<script src="data2.js"></script>
+<script src="data3.js"></script>
+<script src="data4.js"></script>
+<script src="data5.js"></script>
+<script src="luck/luck.js"></script>
+<script src="luck/calc_ui.js"></script>
+<script src="tierlist/tierlist.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
